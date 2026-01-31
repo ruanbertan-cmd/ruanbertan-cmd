@@ -1,16 +1,38 @@
-## Hi there 👋
+## 👋 Olá, eu sou o Ruan
 
-<!--
-**ruanbertan-cmd/ruanbertan-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou um desenvolvedor backend em formação, focado em **PHP**, em transição de carreira para a área de TI.
 
-Here are some ideas to get you started:
+Gosto de trabalhar com lógica, organização de código e resolução de problemas reais.  
+Tenho facilidade em aprender na prática e evoluir projetos de forma contínua.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tecnologias que estudo e utilizo
+
+- PHP
+- Python
+- MySQL
+- HTML & CSS
+- Git & GitHub
+
+---
+
+## 📂 Projetos em destaque
+
+🔹 **projeto_Sistema_proposta**  
+Sistema desenvolvido em PHP com CRUD completo e integração com banco de dados.  
+➡️ Foco em organização, lógica e funcionamento.
+
+🔹 **AutomacaoControlePrensado**  
+Aplicação em Python voltada à análise de dados e automação de um processo manual de classificação.
+
+*(Os projetos estão em constante evolução.)*
+
+---
+
+## 🎯 Objetivo
+
+Atuar como **Desenvolvedor Backend Júnior**, contribuindo com soluções práticas enquanto continuo evoluindo tecnicamente.
+
+📫 **Contato:**  
+- GitHub: https://github.com/ruanbertan-cmd
