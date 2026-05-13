@@ -26,6 +26,9 @@ Sistema desenvolvido em PHP com CRUD completo e integração com banco de dados.
 🔹 **AutomacaoControlePrensado**  
 Aplicação em Python voltada à análise de dados e automação de um processo manual de classificação.
 
+🔹 **SistemaDeMinimas**  
+Plataforma desenvolvida em PHP + MySQL para registro, classificação e controle de produção de imagens de produtos.
+
 *(Os projetos estão em constante evolução.)*
 
 ---
